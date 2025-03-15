@@ -51,11 +51,11 @@
 
 ### Archives
 
-Generic
+- Generic
  * [[.dat]]
  * [[.bin]]
 
-HUD
+- HUD
 * [[.pac]]
 * [[.idd]]
 
