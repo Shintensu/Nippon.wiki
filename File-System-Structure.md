@@ -1,4 +1,4 @@
-# data/data_pc/data_switch
+# data/data_pc/data_switch 
 If named data the data will be read as unencrypted from there if the right conditional branch is set to ``0x01`` in the code at ``main.dll + 0x15269D``. Furthermore ``main.dll + 0x4B5C6D`` and ``main.dll + 0x4B5FA4`` need to be set to ``0x9090``.
 
 * ## an
