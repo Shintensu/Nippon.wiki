@@ -1,6 +1,6 @@
 This is the main folder containing any game assets, named data_pc on PC and data_switch on switch.
 
-In this wiki only the entity/asset names will be used, excluding any extensions. Some files may have ``_f``, ``_g`` or ``_j`` suffixes. Those indicate that they are their French, German and Japanese variants respectively.
+In this part of the wiki only the entity/asset names will be used, excluding any extensions. Some files may have ``_f``, ``_g`` or ``_j`` suffixes. Those indicate that they are their French, German and Japanese variants respectively.
 
 ## Encryption
 All files on PC are encrypted by default, apart from ``.afs2`` and ``.cid`` files.
