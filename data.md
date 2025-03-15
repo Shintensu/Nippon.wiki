@@ -5,3 +5,6 @@ If simply named data on PC, this is where the game will read files from if encry
 To disable encryption one must change the code at ``main.dll + 0x15269D`` from ``0x01`` to ``0x00``. (This value can be dynamically changed at runtime, allowing to essentially hotswap between encrypted and non encrypted files).
 
 Then to prevent crashing, one must change the code at ``main.dll + 0x4B5C6D`` and ``main.dll + 0x4B5FA4`` from ``0x0C7f`` to ``0x9090``.
+
+
+In this wiki only the entity/asset names will be used, excluding any extensions. Some files may have ``_f``, ``_g`` or ``_j`` suffixes. Those indicate that they are their French, German and Japanese variants respectively.
