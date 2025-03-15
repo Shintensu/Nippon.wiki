@@ -6,7 +6,7 @@
 
 # Game Assets (data_pc)
 <details>
-<summary> [[data/data_pc/data_switch]] </summary>
+<summary> [[data]] </summary>
 <br>
 
 * [[an]]
