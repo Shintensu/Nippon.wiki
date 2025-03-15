@@ -45,6 +45,45 @@
 * [[wp]]
 </details>
 
+<details>
+<summary> [[Asset Types]] </summary>
+<br>
+
+## Archives
+
+### Generic
+* [[.dat]]
+* [[.bin]]
+
+### HUD
+* [[.pac]]
+* [[.idd]]
+
+## Sound
+
+* [[.adx]]
+* [[.afd]]
+* [[.afs2]]
+* [[.ses]]
+
+## Textures
+* [[.dds]]
+
+## Video
+* [[.usm]]
+
+## Config/Keys
+* [[.acf]]
+* [[.cip]]
+
+
+## Debug
+* [[.chp]]
+
+## Tables
+* [[.csv]]
+
+</details>
 
 # Other Assets
 * [[Wallpapers]]
