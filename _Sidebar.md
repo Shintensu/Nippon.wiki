@@ -4,7 +4,7 @@
 * [[Installation and Usage]]
 * [[Other Resources And Tools]]
 
-# Game Assets (data_pc)
+# Game Assets (data / data_pc / data_switch)
 <details>
 <summary> [[data]] </summary>
 <br>
