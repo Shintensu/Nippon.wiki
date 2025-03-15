@@ -49,38 +49,37 @@
 <summary> [[Asset Types]] </summary>
 <br>
 
-## Archives
+### Archives
 
-### Generic
-* [[.dat]]
-* [[.bin]]
+Generic
+ * [[.dat]]
+ * [[.bin]]
 
-### HUD
+HUD
 * [[.pac]]
 * [[.idd]]
 
-## Sound
+### Sound
 
 * [[.adx]]
 * [[.afd]]
 * [[.afs2]]
 * [[.ses]]
 
-## Textures
+### Textures
 * [[.dds]]
 
-## Video
+### Video
 * [[.usm]]
 
-## Config/Keys
+### Config/Keys
 * [[.acf]]
 * [[.cip]]
 
-
-## Debug
+### Debug
 * [[.chp]]
 
-## Tables
+### Tables
 * [[.csv]]
 
 </details>
