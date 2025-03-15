@@ -2,7 +2,7 @@ This is the main folder containing any game assets, named data_pc on PC and data
 
 In this wiki only the entity/asset names will be used, excluding any extensions. Some files may have ``_f``, ``_g`` or ``_j`` suffixes. Those indicate that they are their French, German and Japanese variants respectively.
 
-# Encryption
+## Encryption
 If simply named data on PC, this is where the game will read files from if encryption is disabled.
 
 To disable encryption one must change the code at ``main.dll + 0x15269D`` from ``0x01`` to ``0x00``. (This value can be dynamically changed at runtime, allowing to essentially hotswap between encrypted and non encrypted files).
