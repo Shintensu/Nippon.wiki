@@ -1,0 +1,1 @@
+This folder contains Wallpapers in sizes 1280x720 and 1920x1080, both contained in their own folders.
