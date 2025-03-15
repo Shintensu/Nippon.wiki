@@ -1,0 +1,7 @@
+This is the main folder containing any game assets, named data_pc on PC and data_switch on switch.
+
+If simply named data on PC, this is where the game will read files from if encryption is disabled.
+
+To disable encryption one must change the code at ``main.dll + 0x15269D`` from ``0x01`` to ``0x00``. (This value can be dynamically changed at runtime, allowing to essentially hotswap between encrypted and non encrypted files).
+
+Then to prevent crashing, one must change the code at ``main.dll + 0x4B5C6D`` and ``main.dll + 0x4B5FA4`` from ``0x0C7f`` to ``0x9090``.
