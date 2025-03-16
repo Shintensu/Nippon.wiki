@@ -1,1 +1,1 @@
-Steams API dll.
+Steam's API dll.
