@@ -14,4 +14,4 @@ Then to prevent crashing, one must change the code at ``main.dll + 0x4B5C6D`` an
 ## st/r
 The ``st`` folders are the different sections of the game. The name likely comes from "Stage".
 
-The ``r`` files within the Stage folders are the different levels within the Stages. The name likely coems from "Region"
+The ``r`` files within the Stage folders are the different levels within the Stages. The name likely comes from "Region"
