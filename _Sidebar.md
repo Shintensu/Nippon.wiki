@@ -51,13 +51,35 @@
 
 ### Archives
 
-- Generic
- * [[.dat]]
- * [[.bin]]
+Generic
 
-- HUD
-* [[.pac]]
-* [[.idd]]
+<details>
+<summary> [[.dat]] </summary>
+<br>
+
+</details>
+
+<details>
+<summary> [[.bin]] </summary>
+<br>
+
+* [[.MSD]]
+
+</details>
+
+HUD
+
+<details>
+<summary> [[.pac]] </summary>
+<br>
+
+</details>
+
+<details>
+<summary> [[.idd]] </summary>
+<br>
+
+</details>
 
 ### Sound
 
