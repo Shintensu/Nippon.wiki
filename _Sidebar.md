@@ -9,40 +9,40 @@
 <summary> [[data]] </summary>
 <br>
 
-* [[an]]
-* [[bgm]]
-* [[config]]
+* [[an]] (Animals)
+* [[bgm]] (Background Music)
+* [[config]] (Encryption)
 * [[dr]]
-* [[em]]
+* [[em]] (Enemies)
 * [[es]]
-* [[et]]
+* [[et]] (Entities)
 * [[etc]]
 * [[event]]
 * [[gt]]
 * [[hl]]
-* [[hm]]
-* [[id]]
-* [[illust]]
-* [[it]]
+* [[hm]] (Humans)
+* [[id]] (Menu and UI)
+* [[illust]] (Illustrations)
+* [[it]] (Items)
 * [[iteminfo]]
 * [[map]]
 * [[movie]]
 * [[package]]
-* [[pl]]
+* [[pl]] (Players/Main Characters)
 * [[privilege]]
-* [[se]]
-* [[st0]]
-* [[st1]]
-* [[st2]]
-* [[st3]]
-* [[stc]]
-* [[std]]
-* [[ste]]
-* [[stf]]
+* [[se]] (Sound Effects)
+* [[st0]] (Debug Levels)
+* [[st1]] (Eastern Nippon Levels)
+* [[st2]] (Western Nippon Levels)
+* [[st3]] (Kamui Levels)
+* [[stc]] (Menu Levels)
+* [[std]] (Beta Levels)
+* [[ste]] (Fishing Levels)
+* [[stf]] (Open-/Overworld Levels)
 * [[us]]
 * [[ut]]
 * [[vt]]
-* [[wp]]
+* [[wp]] (Weapons)
 </details>
 
 <details>
