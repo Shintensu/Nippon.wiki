@@ -17,12 +17,12 @@
 
 ## an10
 ## an11
-## an12 (not implemented)
+
 ## an13
-## an14 (not implemented)
-## an15 (not implemented)
+
+
 ## an16
-## an17 (not implemented)
+
 ## an18
 ## an19
 ## an1a
@@ -40,14 +40,14 @@
 ## an25
 ## an26
 ## an27
-## an28 (not implemented)
-## an29 (not implemented)
+
+
 ## an2a
 ## an2b
 ## an2c
-## an2d (not implemented)
-## an2e (not implemented)
-## an2f (not implemented)
+
+
+
 
 ## an80
 ## an81
@@ -56,15 +56,15 @@
 ## an84
 ## an85
 ## an86
-## an87 (not implemented)
-## an88 (not implemented)
-## an89 (not implemented)
-## an8a (not implemented)
-## an8b (not implemented)
+
+
+
+
+
 ## an8c
-## an8d (not implemented)
-## an8e (not implemented)
-## an8f (not implemented)
+
+
+
 
 
 ## ana0
@@ -115,7 +115,6 @@
 ## anc9
 ## anca
 ## ancb
-## ancc (not implemented)
-## ancd (not implemented)
-## ance (not implemented)
-## ancf (not implemented)
+
+
+
