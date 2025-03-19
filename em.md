@@ -5,7 +5,7 @@
 ## em04
 ## em05
 ## em06
-## em07 (not implemented)
+
 ## em08
 ## em09
 ## em0a
@@ -20,7 +20,7 @@
 ## em12
 ## em13
 ## em14
-## em15 (not implemented)
+
 ## em16
 ## em17
 ## em18
@@ -37,7 +37,7 @@
 ## em22
 ## em23
 ## em24
-## em25 (not implemented)
+
 ## em26
 ## em27
 ## em28
@@ -54,14 +54,14 @@
 ## em32
 ## em33
 ## em34
-## em35 (not implemented)
-## em36 (not implemented)
+
+
 ## em37
 ## em38
 ## em39
 ## em3a
-## em3b (not implemented)
-## em3c (not implemented)
+
+
 ## em3d
 ## em3e
 ## em3f
@@ -98,7 +98,7 @@
 ## em5c
 ## em5d
 ## em5e
-## em5f (not implemented)
+
 
 ## em60
 ## em61
@@ -122,7 +122,7 @@
 ## em72
 ## em73
 ## em74
-## em75 (not implemented)
+
 ## em76
 ## em77
 ## em78
@@ -156,14 +156,13 @@
 ## em92
 ## em93
 ## em94
-## em95 (not implemented)
-## em96 (not implemented)
-## em97 (not implemented)
-## em98 (not implemented)
-## em99 (not implemented)
-## em9a (not implemented)
-## em9b (not implemented)
-## em9c (not implemented)
-## em9d (not implemented)
-## em9e (not implemented)
-## em9f (not implemented)
+
+
+
+
+
+
+
+
+
+
