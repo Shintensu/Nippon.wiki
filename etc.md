@@ -1,6 +1,10 @@
+## [[etc/cock]]
+## [[etc/debug]]
+## [[etc/gallery]]
+## [[etc/mc]]
 ## core
-## core_20
 ## coresnd
+## core_20
 ## McFile
 ## merge_param
 ## PalMenu
