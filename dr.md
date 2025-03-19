@@ -34,7 +34,7 @@
 
 
 ## dr20
-## dr21 (not implemented)
+
 ## dr22
 ## dr23
 ## dr24
@@ -42,13 +42,13 @@
 ## dr26
 ## dr27
 ## dr28
-## dr29 (not implemented)
-## dr2a (not implemented)
-## dr2b (not implemented)
-## dr2c (not implemented)
-## dr2d (not implemented)
-## dr2e (not implemented)
-## dr2f (not implemented)
+
+
+
+
+
+
+
 
 ## dr30
 ## dr31
@@ -59,8 +59,8 @@
 ## dr36
 ## dr37
 ## dr38
-## dr39 (not implemented)
-## dr3a (not implemented)
+
+
 ## dr3b
 ## dr3c
 ## dr3d
@@ -78,7 +78,6 @@
 ## dr48
 ## dr49
 ## dr4a
-## dr4b (not implemented)
-## dr4c (not implemented)
-## dr4d (not implemented)
-## dr4f (not implemented)
+
+
+
