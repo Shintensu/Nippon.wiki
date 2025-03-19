@@ -48,11 +48,48 @@
 * [[gt]]
 * [[hl]]
 * [[hm]] (Humans)
-* [[id]] (Menu and UI)
+
+<ul>
+<li>
+<details>
+<summary> [[id]] (Menu and UI) </summary>
+<br>
+
+* [[id/AnimalFile]]
+* [[id/EmFile]]
+* [[id/FishFile]]
+* [[id/FudePicture]]
+* [[id/IsFile]]
+* [[id/ItShop]]
+* [[id/SgFude]]
+* [[id/SkFile]]
+* [[id/TreasureFile]]
+* [[id/weapon]]
+
+</details>
+</li>
+</ul>
+
 * [[illust]] (Illustrations)
 * [[it]] (Items)
 * [[iteminfo]]
-* [[map]]
+
+<ul>
+<li>
+<details>
+<summary> [[map]] </summary>
+<br>
+
+* [[map/st1]]
+* [[map/st2]]
+* [[map/st3]]
+* [[map/stf]]
+* [[map/world]]
+
+</details>
+</li>
+</ul>
+
 * [[movie]]
 * [[package]]
 * [[pl]] (Players/Main Characters)
