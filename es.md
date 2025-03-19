@@ -64,7 +64,7 @@
 ## es3c
 ## es3d
 ## es3e
-## es3f (not implemented)
+
 
 ## es40
 ## es41
@@ -80,7 +80,7 @@
 ## es4b
 ## es4c
 ## es4d
-## es4e (not implemented)
+
 ## es4f
 
 ## es50
@@ -90,9 +90,9 @@
 ## es54
 ## es55
 ## es56
-## es57 (not implemented)
-## es58 (not implemented)
-## es59 (not implemented)
+
+
+
 ## es5a
 ## es5b
 ## es5c
@@ -155,35 +155,35 @@
 ## es91
 ## es92
 ## es93
-## es94 (not implemented)
-## es95 (not implemented)
-## es96 (not implemented)
-## es97 (not implemented)
-## es98 (not implemented)
-## es99 (not implemented)
-## es9a (not implemented)
-## es9b (not implemented)
-## es9c (not implemented)
-## es9d (not implemented)
-## es9e (not implemented)
-## es9f (not implemented)
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## esd0
-## esd1 (not implemented)
-## esd2 (not implemented)
-## esd3 (not implemented)
-## esd4 (not implemented)
-## esd5 (not implemented)
-## esd6 (not implemented)
-## esd7 (not implemented)
-## esd8 (not implemented)
-## esd9 (not implemented)
-## esda (not implemented)
-## esdb (not implemented)
-## esdc (not implemented)
-## esdd (not implemented)
-## esde (not implemented)
-## esdf (not implemented)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## ese0
 ## ese1
@@ -217,4 +217,3 @@
 ## esfc
 ## esfd
 ## esfe
-## esff (not implemented)
