@@ -1,0 +1,10 @@
+## fude_issen
+## fude_kabetari
+## fude_kiri
+## fude_koumyou
+## fude_ouka0
+## fude_ouka1
+## fude_ouka2
+## fude_sippu
+## fude_suikyou
+## fude_tekadama
