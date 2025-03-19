@@ -1,3 +1,13 @@
+## [[id/AnimalFile]]
+## [[id/EmFile]]
+## [[id/FishFile]]
+## [[id/FudePicture]]
+## [[id/IsFile]]
+## [[id/ItShop]]
+## [[id/SgFude]]
+## [[id/SkFile]]
+## [[id/TreasureFile]]
+## [[id/weapon]]
 ## AnimalFileMod
 ## EmFileIcon
 ## EmFileMes
