@@ -15,3 +15,63 @@ Then to prevent crashing, one must change the code at ``main.dll + 0x4B5C6D`` an
 The ``st`` folders are the different sections of the game. The name likely comes from "Stage".
 
 The ``r`` files within the Stage folders are the different levels within the Stages. The name likely comes from "Region"
+
+<br>
+
+## [[an]] (Animals)
+
+## [[bgm]] (Background Music)
+
+* ### [[bgm/extension]]
+
+## [[config]] (Encryption)
+## [[dr]]
+## [[em]] (Enemies)
+## [[es]]
+## [[et]] (Entities)
+
+## [[etc]]
+* ### [[etc/cock]]
+* ### [[etc/debug]]
+* ### [[etc/gallery]]
+* ### [[etc/mc]]
+
+## [[event]]
+## [[gt]]
+## [[hl]]
+## [[hm]] (Humans)
+## [[id]] (Menu and UI)
+## [[illust]] (Illustrations)
+## [[it]] (Items)
+## [[iteminfo]]
+## [[map]]
+## [[movie]]
+## [[package]]
+## [[pl]] (Players/Main Characters)
+## [[privilege]]
+
+## [[se]] (Sound Effects) 
+
+* ### [[se/an]]
+* ### [[se/core]]
+* ### [[se/eb]]
+* ### [[se/em]]
+* ### [[se/ev]]
+* ### [[se/fs]]
+* ### [[se/hxextension]]
+* ### [[se/pl]]
+* ### [[se/st]]
+* ### [[se/wp]]
+
+## [[st0]] (Debug Levels)
+## [[st1]] (Eastern Nippon Levels)
+## [[st2]] (Western Nippon Levels)
+## [[st3]] (Kamui Levels)
+## [[stc]] (Menu Levels)
+## [[std]] (Beta Levels)
+## [[ste]] (Fishing Levels)
+## [[stf]] (Open-/Overworld Levels)
+## [[us]]
+## [[ut]]
+## [[vt]]
+## [[wp]] (Weapons)
