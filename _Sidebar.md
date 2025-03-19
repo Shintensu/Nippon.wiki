@@ -10,13 +10,40 @@
 <br>
 
 * [[an]] (Animals)
-* [[bgm]] (Background Music)
+
+<ul>
+<li>
+<details>
+<summary> [[bgm]] (Background Music) </summary>
+<br>
+
+* [[bgm/extension]]
+
+</details>
+</li>
+</ul>
+
 * [[config]] (Encryption)
 * [[dr]]
 * [[em]] (Enemies)
 * [[es]]
 * [[et]] (Entities)
-* [[etc]]
+
+<ul>
+<li>
+<details>
+<summary> [[etc]] </summary>
+<br>
+
+* [[etc/cock]]
+* [[etc/debug]]
+* [[etc/gallery]]
+* [[etc/mc]]
+
+</details>
+</li>
+</ul>
+
 * [[event]]
 * [[gt]]
 * [[hl]]
@@ -30,7 +57,28 @@
 * [[package]]
 * [[pl]] (Players/Main Characters)
 * [[privilege]]
-* [[se]] (Sound Effects)
+
+<ul>
+<li>
+<details>
+<summary> [[se]] (Sound Effects) </summary>
+<br>
+
+* [[se/an]]
+* [[se/core]]
+* [[se/eb]]
+* [[se/em]]
+* [[se/ev]]
+* [[se/fs]]
+* [[se/hxextension]]
+* [[se/pl]]
+* [[se/st]]
+* [[se/wp]]
+
+</details>
+</li>
+</ul>
+
 * [[st0]] (Debug Levels)
 * [[st1]] (Eastern Nippon Levels)
 * [[st2]] (Western Nippon Levels)
@@ -43,11 +91,14 @@
 * [[ut]]
 * [[vt]]
 * [[wp]] (Weapons)
+
 </details>
 
 <details>
 <summary> [[Asset Types]] </summary>
 <br>
+<ul>
+<il>
 
 ### Archives
 
@@ -103,6 +154,9 @@ HUD
 
 ### Tables
 * [[.csv]]
+
+</il>
+</ul>
 
 </details>
 
