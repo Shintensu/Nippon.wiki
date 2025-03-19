@@ -10,112 +10,27 @@
 <br>
 
 * [[an]] (Animals)
-
-<ul>
-<li>
-<details>
-<summary> [[bgm]] (Background Music) </summary>
-<br>
-
-* [[bgm/extension]]
-
-</details>
-</li>
-</ul>
-
+* [[bgm]] (Background Music)
 * [[config]] (Encryption)
 * [[dr]]
 * [[em]] (Enemies)
 * [[es]]
 * [[et]] (Entities)
-
-<ul>
-<li>
-<details>
-<summary> [[etc]] </summary>
-<br>
-
-* [[etc/cock]]
-* [[etc/debug]]
-* [[etc/gallery]]
-* [[etc/mc]]
-
-</details>
-</li>
-</ul>
-
+* [[etc]] 
 * [[event]]
 * [[gt]]
 * [[hl]]
 * [[hm]] (Humans)
-
-<ul>
-<li>
-<details>
-<summary> [[id]] (Menu and UI) </summary>
-<br>
-
-* [[id/AnimalFile]]
-* [[id/EmFile]]
-* [[id/FishFile]]
-* [[id/FudePicture]]
-* [[id/IsFile]]
-* [[id/ItShop]]
-* [[id/SgFude]]
-* [[id/SkFile]]
-* [[id/TreasureFile]]
-* [[id/weapon]]
-
-</details>
-</li>
-</ul>
-
+* [[id]] (Menu and UI)
 * [[illust]] (Illustrations)
 * [[it]] (Items)
 * [[iteminfo]]
-
-<ul>
-<li>
-<details>
-<summary> [[map]] </summary>
-<br>
-
-* [[map/st1]]
-* [[map/st2]]
-* [[map/st3]]
-* [[map/stf]]
-* [[map/world]]
-
-</details>
-</li>
-</ul>
-
+* [[map]]
 * [[movie]]
 * [[package]]
 * [[pl]] (Players/Main Characters)
 * [[privilege]]
-
-<ul>
-<li>
-<details>
-<summary> [[se]] (Sound Effects) </summary>
-<br>
-
-* [[se/an]]
-* [[se/core]]
-* [[se/eb]]
-* [[se/em]]
-* [[se/ev]]
-* [[se/fs]]
-* [[se/hxextension]]
-* [[se/pl]]
-* [[se/st]]
-* [[se/wp]]
-
-</details>
-</li>
-</ul>
-
+* [[se]] (Sound Effects) 
 * [[st0]] (Debug Levels)
 * [[st1]] (Eastern Nippon Levels)
 * [[st2]] (Western Nippon Levels)
