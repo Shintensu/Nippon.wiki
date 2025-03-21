@@ -57,6 +57,7 @@
 ## vt38
 ## vt39
 ## vt3a
+cKiType008 - Breakable pot
 ## vt3b
 ## vt3c
 ## vt3d
