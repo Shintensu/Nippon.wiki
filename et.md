@@ -106,6 +106,7 @@
 ## et72
 ## et73
 ## et74
+Golden Gate
 ## et75
 ## et76
 ## et77
@@ -133,8 +134,12 @@
 ## et8e
 ## et8f
 ## et90
+Origin Mirror
 ## et91
+Origin Mirror
 ## et92
+Origin Mirror
+Origin Mirror
 ## et93
 ## et94
 ## et95
